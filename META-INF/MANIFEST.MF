@@ -1,0 +1,23 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA1-Digest: Nnd5fDbLCahWIE6mjVs99CBz7Ak=
+
+Name: lib/arm64-v8a/lib_burst_generated.so
+SHA1-Digest: s98ka2iD59lYtEXLGMAQLDtpBQo=
+
+Name: lib/arm64-v8a/libil2cpp.so
+SHA1-Digest: nxiv9RGgWwTQ8B5VVoww8wTVwz8=
+
+Name: lib/arm64-v8a/libmain.so
+SHA1-Digest: jm/WMYYoNimOFRukR7JRG8Rm0aI=
+
+Name: lib/arm64-v8a/libpairipcore.so
+SHA1-Digest: VKGIWyC8AaZSCGwGmXEc6PIsPss=
+
+Name: lib/arm64-v8a/libunity.so
+SHA1-Digest: ghBxDEuT/y5qY1LmgN8apRdLHk0=
+
+Name: stamp-cert-sha256
+SHA1-Digest: 5vTkm69vqAbusD/fho7oWwc7j+I=
+
